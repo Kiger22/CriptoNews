@@ -1,0 +1,91 @@
+.card {
+	background: linear-gradient(135deg, var(--kg--bg-card) 0%, rgba(45, 63, 91, 0.5) 100%);
+	border: 1px solid var(--kg--border);
+	padding: var(--kg--padding-lg);
+	border-radius: var(--kg--border-radius);
+	transition: var(--kg--transition);
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.card:hover {
+	background: linear-gradient(135deg, var(--kg--bg-hover) 0%, rgba(45, 63, 91, 0.8) 100%);
+	border-color: var(--kg--accent-primary);
+	transform: translateY(-8px);
+	box-shadow: var(--kg--box-shadow);
+}
+
+.card h3 {
+	margin: 0 0 var(--kg--margin-sm);
+	font-size: var(--kg--font-size-lg);
+	font-weight: 700;
+	color: var(--kg--text-primary);
+	line-height: var(--kg--line-height-sm);
+}
+
+.meta {
+	color: var(--kg--text-muted);
+	font-size: var(--kg--font-size-sm);
+	margin-bottom: var(--kg--margin-sm);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.snippet {
+	color: var(--kg--text-secondary);
+	font-size: var(--kg--font-size-sm);
+	margin: 0 0 var(--kg--margin-sm);
+	flex-grow: 1;
+	line-height: var(--kg--line-height-sm);
+}
+
+.card-actions {
+	display: flex;
+	gap: var(--kg--gap-sm);
+	flex-wrap: wrap;
+}
+
+.card-actions a,
+.card-actions .btn {
+	display: inline-block;
+	color: #fff;
+	text-decoration: none;
+	background: var(--kg--action-bg);
+	flex: 1;
+	min-width: 0;
+	text-align: center;
+	min-height: 44px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.card-actions .disabled-link {
+	display: inline-block;
+	color: var(--kg--text-muted);
+	padding: var(--kg--padding-sm) var(--kg--padding-lg);
+	border: 1px solid var(--kg--border);
+	border-radius: var(--kg--border-radius);
+	text-align: center;
+	flex: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.card-actions a:hover {
+	background: var(--kg--action-hover);
+	transform: translateY(-2px);
+	box-shadow: var(--kg--box-shadow);
+}
+
+.card-actions .btn--outline {
+	background: transparent;
+	color: var(--kg--accent-link);
+	border: 2px solid var(--kg--accent-link);
+}
+
+.card-actions a:active {
+	transform: scale(0.98);
+}

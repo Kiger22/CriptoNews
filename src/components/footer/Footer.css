@@ -1,0 +1,16 @@
+/* El margen automático coloca el pie al final cuando hay poco contenido. */
+.footer {
+	color: var(--kg--text-muted);
+	font-size: var(--kg--font-size-sm);
+	padding: var(--kg--padding-lg) 0;
+	border-top: 1px solid var(--kg--border);
+	text-align: center;
+	margin-top: auto;
+}
+
+@media (max-width: 480px) {
+	.footer {
+		padding: var(--kg--padding-sm) 0;
+		font-size: var(--kg--font-size-sm);
+	}
+}

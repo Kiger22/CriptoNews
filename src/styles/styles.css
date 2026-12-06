@@ -1,0 +1,63 @@
+/* Valores compartidos para que el mismo color o espacio se ajuste desde un solo lugar. */
+:root {
+  --kg--margin: 16px;
+  --kg--margin-sm: 8px;
+  --kg--margin-lg: 24px;
+  --kg--margin-xl: 32px;
+
+  --kg--padding: 16px;
+  --kg--padding-sm: 8px;
+  --kg--padding-md: 16px;
+  --kg--padding-lg: 24px;
+  --kg--padding-xl: 32px;
+
+  --kg--gap: 16px;
+  --kg--gap-sm: 8px;
+  --kg--gap-lg: 24px;
+
+  --kg--font-primary: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --kg--font-secondary: 'Poppins', sans-serif;
+  --kg--font-size: 16px;
+  --kg--font-size-sm: 14px;
+  --kg--font-size-lg: 18px;
+  --kg--font-size-xl: 22px;
+  --kg--font-size-xxl: 24px;
+
+  --kg--font-weight-bold: 700;
+  --kg--line-height-sm: 1.4;
+
+  --kg--bg-dark: #0f172a;
+  --kg--bg-card: #1a2847;
+  --kg--bg-hover: #243659;
+  --kg--accent-primary: #8b5cf6;
+  --kg--accent-link: #c4b5fd;
+  --kg--accent-secondary: #06b6d4;
+  --kg--action-bg: #6d28d9;
+  --kg--action-hover: #5b21b6;
+  --kg--text-primary: #f0f9ff;
+  --kg--text-secondary: #cbd5e1;
+  --kg--text-muted: #94a3b8;
+  --kg--border: #334155;
+  --kg--border-radius: 6px;
+  --kg--box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  --kg--hero-width: 100%;
+  --kg--error: #ef4444;
+  --kg--transition: 0.2s ease;
+}
+
+/* Estilos globales */
+body {
+  font-family: var(--kg--font-primary);
+  font-size: var(--kg--font-size);
+  line-height: 1.6;
+  color: var(--kg--text-primary);
+  background: linear-gradient(135deg, var(--kg--bg-dark) 0%, #1a2d47 100%);
+  margin: 0;
+  padding: 0;
+}
+
+
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--kg--accent-secondary);
+  outline-offset: 3px;
+}

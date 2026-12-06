@@ -1,0 +1,48 @@
+/* Estilos compartidos por enlaces y botones de acción. */
+.btn {
+  display: inline-block;
+  padding: var(--kg--padding-sm) var(--kg--padding-lg);
+  border-radius: var(--kg--border-radius);
+  font-weight: var(--kg--font-weight-bold);
+  cursor: pointer;
+  transition: var(--kg--transition);
+  font-size: var(--kg--font-size-sm);
+  text-decoration: none;
+  border: none;
+  min-height: 44px;
+  text-align: center;
+}
+
+.btn--primary,
+.btn {
+  background: var(--kg--action-bg);
+  color: #fff;
+  box-shadow: var(--kg--box-shadow);
+}
+
+.btn--outline {
+  background: transparent;
+  border: 2px solid var(--kg--accent-link);
+  color: var(--kg--accent-link);
+}
+
+.btn:hover {
+  background: var(--kg--action-hover);
+  transform: translateY(-2px);
+}
+
+.btn--outline:hover {
+  background: rgba(196, 181, 253, 0.1);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.actions {
+  display: flex;
+  gap: var(--kg--gap-lg);
+  margin-top: var(--kg--margin-lg);
+  flex-wrap: wrap;
+}

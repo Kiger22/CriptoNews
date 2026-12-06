@@ -1,0 +1,28 @@
+.app {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 var(--kg--margin);
+  display: flex;
+  flex-direction: column;
+}
+
+.center {
+  margin: 32px 0;
+  text-align: center;
+}
+
+.error {
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.55);
+  padding: var(--kg--padding-sm);
+  border-radius: var(--kg--border-radius);
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 0 var(--kg--padding-sm);
+  }
+}

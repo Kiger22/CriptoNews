@@ -1,0 +1,11 @@
+/* La página ocupa el espacio disponible para que el pie quede abajo. */
+.favorites-page {
+  flex: 1;
+}
+
+.favorites-status {
+  color: var(--kg--text-secondary);
+  font-size: var(--kg--font-size-sm);
+  text-align: center;
+  padding: var(--kg--padding-lg);
+}

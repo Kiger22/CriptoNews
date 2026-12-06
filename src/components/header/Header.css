@@ -1,0 +1,68 @@
+/* Estilos aislados de la cabecera para no afectar a las demás partes de la página. */
+.header {
+	font-family: var(--kg--font-secondary);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: var(--kg--gap);
+	padding: var(--kg--padding) 0;
+	border-bottom: 1px solid var(--kg--border);
+	margin-bottom: var(--kg--margin-lg);
+}
+
+.header .logo {
+	display: block;
+	width: clamp(72px, 10vw, 112px);
+	height: auto;
+	flex: 0 0 auto;
+}
+
+.header h1 {
+	font-size: var(--kg--font-size-xxl);
+	margin: 0;
+	background: linear-gradient(135deg, var(--kg--accent-primary), var(--kg--accent-secondary));
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	letter-spacing: -0.5px;
+	text-align: center;
+}
+
+.header nav {
+	display: flex;
+	gap: var(--kg--gap-sm);
+	flex: 0 0 auto;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.header a,
+.header .btn {
+	color: var(--kg--text-secondary);
+	text-decoration: none;
+	font-weight: var(--kg--font-weight-bold);
+	transition: var(--kg--transition);
+	padding: var(--kg--padding-sm) var(--kg--padding);
+	border-radius: var(--kg--border-radius);
+	background: transparent;
+	border: none;
+}
+
+.header a:hover,
+.header .btn:hover {
+	color: var(--kg--accent-link);
+	background: rgba(139, 92, 246, 0.1);
+	transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+	.header {
+		flex-direction: column;
+		gap: var(--kg--gap-sm);
+		text-align: center;
+	}
+
+	.header h1 {
+		font-size: var(--kg--font-size-lg);
+	}
+}
